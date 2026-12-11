@@ -25,3 +25,19 @@ I am currently putting my skills into practice through hands-on industry experie
 **Contact me:** alokrk04@gmail.com | +918660338051
 
 ***
+
+
+---
+
+## Validation and engineering roadmap
+
+Confirm CGPA before publishing; check all project links, technology versions and local build instructions.
+
+The items below are planned improvements, **not completed or verified results**.
+
+- [ ] Test setup in a clean environment and document exact run commands.
+- [ ] Add automated tests for core behavior and common errors.
+- [ ] Document dataset/source provenance and representative sample output.
+- [ ] Publish reproducible evaluation metrics or explain why they are not applicable.
+- [ ] Add a screenshot or demo and document limitations.
+- [ ] Keep secrets and generated artifacts out of version control.
